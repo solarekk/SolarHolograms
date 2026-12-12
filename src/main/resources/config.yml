@@ -1,0 +1,3 @@
+# Konfiguracja SolarHolograms (by solarcode)
+# Hologramy zapisuja sie tutaj automatycznie po uzyciu komendy /sh create
+holograms: {}
