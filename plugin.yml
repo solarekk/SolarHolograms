@@ -1,0 +1,10 @@
+name: SolarHolograms
+version: 1.0.0
+main: pl.solarcode.solarholograms.SolarHolograms
+api-version: '1.19'
+author: solarcode
+commands:
+  solarholo:
+    description: Zarzadzanie hologramami SolarHolograms
+    aliases: [sh, sholo]
+    permission: solarholograms.admin
